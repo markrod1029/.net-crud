@@ -1,0 +1,6 @@
+@backendApi_HostAddress = http://localhost:5000 || http://localhost:5260
+
+GET {{backendApi_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

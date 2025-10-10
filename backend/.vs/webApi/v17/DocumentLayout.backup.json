@@ -1,0 +1,204 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Admin\\Documents\\GitHub\\.net-crud\\backend\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{DC611B3E-8F73-4158-BB21-CF231E36B724}|webApi\\webApi.csproj|c:\\users\\admin\\documents\\github\\.net-crud\\backend\\webapi\\models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DC611B3E-8F73-4158-BB21-CF231E36B724}|webApi\\webApi.csproj|solutionrelative:webapi\\models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DC611B3E-8F73-4158-BB21-CF231E36B724}|webApi\\webApi.csproj|c:\\users\\admin\\documents\\github\\.net-crud\\backend\\webapi\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DC611B3E-8F73-4158-BB21-CF231E36B724}|webApi\\webApi.csproj|solutionrelative:webapi\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DC611B3E-8F73-4158-BB21-CF231E36B724}|webApi\\webApi.csproj|c:\\users\\admin\\documents\\github\\.net-crud\\backend\\webapi\\controllers\\weatherforecastcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DC611B3E-8F73-4158-BB21-CF231E36B724}|webApi\\webApi.csproj|solutionrelative:webapi\\controllers\\weatherforecastcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DC611B3E-8F73-4158-BB21-CF231E36B724}|webApi\\webApi.csproj|c:\\users\\admin\\documents\\github\\.net-crud\\backend\\webapi\\repositories\\repository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DC611B3E-8F73-4158-BB21-CF231E36B724}|webApi\\webApi.csproj|solutionrelative:webapi\\repositories\\repository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DC611B3E-8F73-4158-BB21-CF231E36B724}|webApi\\webApi.csproj|c:\\users\\admin\\documents\\github\\.net-crud\\backend\\webapi\\repositories\\irepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DC611B3E-8F73-4158-BB21-CF231E36B724}|webApi\\webApi.csproj|solutionrelative:webapi\\repositories\\irepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DC611B3E-8F73-4158-BB21-CF231E36B724}|webApi\\webApi.csproj|c:\\users\\admin\\documents\\github\\.net-crud\\backend\\webapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DC611B3E-8F73-4158-BB21-CF231E36B724}|webApi\\webApi.csproj|solutionrelative:webapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DC611B3E-8F73-4158-BB21-CF231E36B724}|webApi\\webApi.csproj|c:\\users\\admin\\documents\\github\\.net-crud\\backend\\webapi\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DC611B3E-8F73-4158-BB21-CF231E36B724}|webApi\\webApi.csproj|solutionrelative:webapi\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DC611B3E-8F73-4158-BB21-CF231E36B724}|webApi\\webApi.csproj|c:\\users\\admin\\documents\\github\\.net-crud\\backend\\webapi\\controllers\\productcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DC611B3E-8F73-4158-BB21-CF231E36B724}|webApi\\webApi.csproj|solutionrelative:webapi\\controllers\\productcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DC611B3E-8F73-4158-BB21-CF231E36B724}|webApi\\webApi.csproj|c:\\users\\admin\\documents\\github\\.net-crud\\backend\\webapi\\controllers\\userscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DC611B3E-8F73-4158-BB21-CF231E36B724}|webApi\\webApi.csproj|solutionrelative:webapi\\controllers\\userscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DC611B3E-8F73-4158-BB21-CF231E36B724}|webApi\\webApi.csproj|c:\\users\\admin\\documents\\github\\.net-crud\\backend\\webapi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{DC611B3E-8F73-4158-BB21-CF231E36B724}|webApi\\webApi.csproj|solutionrelative:webapi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DC611B3E-8F73-4158-BB21-CF231E36B724}|webApi\\webApi.csproj|c:\\users\\admin\\documents\\github\\.net-crud\\backend\\webapi\\.env||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{DC611B3E-8F73-4158-BB21-CF231E36B724}|webApi\\webApi.csproj|solutionrelative:webapi\\.env||{8B382828-6202-11D1-8870-0000F87579D2}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "WeatherForecastController.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Documents\\GitHub\\.net-crud\\backend\\webApi\\Controllers\\WeatherForecastController.cs",
+              "RelativeDocumentMoniker": "webApi\\Controllers\\WeatherForecastController.cs",
+              "ToolTip": "C:\\Users\\Admin\\Documents\\GitHub\\.net-crud\\backend\\webApi\\Controllers\\WeatherForecastController.cs",
+              "RelativeToolTip": "webApi\\Controllers\\WeatherForecastController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-09T05:25:31.992Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Documents\\GitHub\\.net-crud\\backend\\webApi\\Data\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "webApi\\Data\\AppDbContext.cs",
+              "ToolTip": "C:\\Users\\Admin\\Documents\\GitHub\\.net-crud\\backend\\webApi\\Data\\AppDbContext.cs",
+              "RelativeToolTip": "webApi\\Data\\AppDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAABUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-09T05:02:02.379Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "UsersController.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Documents\\GitHub\\.net-crud\\backend\\webApi\\Controllers\\UsersController.cs",
+              "RelativeDocumentMoniker": "webApi\\Controllers\\UsersController.cs",
+              "ToolTip": "C:\\Users\\Admin\\Documents\\GitHub\\.net-crud\\backend\\webApi\\Controllers\\UsersController.cs",
+              "RelativeToolTip": "webApi\\Controllers\\UsersController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAwwAgAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-09T02:48:12.745Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "User.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Documents\\GitHub\\.net-crud\\backend\\webApi\\Models\\User.cs",
+              "RelativeDocumentMoniker": "webApi\\Models\\User.cs",
+              "ToolTip": "C:\\Users\\Admin\\Documents\\GitHub\\.net-crud\\backend\\webApi\\Models\\User.cs",
+              "RelativeToolTip": "webApi\\Models\\User.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-09T02:46:28.466Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Repository.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Documents\\GitHub\\.net-crud\\backend\\webApi\\Repositories\\Repository.cs",
+              "RelativeDocumentMoniker": "webApi\\Repositories\\Repository.cs",
+              "ToolTip": "C:\\Users\\Admin\\Documents\\GitHub\\.net-crud\\backend\\webApi\\Repositories\\Repository.cs",
+              "RelativeToolTip": "webApi\\Repositories\\Repository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-09T02:28:12.232Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Documents\\GitHub\\.net-crud\\backend\\webApi\\Program.cs",
+              "RelativeDocumentMoniker": "webApi\\Program.cs",
+              "ToolTip": "C:\\Users\\Admin\\Documents\\GitHub\\.net-crud\\backend\\webApi\\Program.cs",
+              "RelativeToolTip": "webApi\\Program.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAAABYAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-09T02:01:26.953Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Product.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Documents\\GitHub\\.net-crud\\backend\\webApi\\Models\\Product.cs",
+              "RelativeDocumentMoniker": "webApi\\Models\\Product.cs",
+              "ToolTip": "C:\\Users\\Admin\\Documents\\GitHub\\.net-crud\\backend\\webApi\\Models\\Product.cs",
+              "RelativeToolTip": "webApi\\Models\\Product.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAcwBsAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-09T02:46:56.915Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "IRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Documents\\GitHub\\.net-crud\\backend\\webApi\\Repositories\\IRepository.cs",
+              "RelativeDocumentMoniker": "webApi\\Repositories\\IRepository.cs",
+              "ToolTip": "C:\\Users\\Admin\\Documents\\GitHub\\.net-crud\\backend\\webApi\\Repositories\\IRepository.cs",
+              "RelativeToolTip": "webApi\\Repositories\\IRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-09T02:27:12.244Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "ProductController.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Documents\\GitHub\\.net-crud\\backend\\webApi\\Controllers\\ProductController.cs",
+              "RelativeDocumentMoniker": "webApi\\Controllers\\ProductController.cs",
+              "ToolTip": "C:\\Users\\Admin\\Documents\\GitHub\\.net-crud\\backend\\webApi\\Controllers\\ProductController.cs",
+              "RelativeToolTip": "webApi\\Controllers\\ProductController.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAAA0AAABGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-09T02:26:07.53Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": ".env",
+              "DocumentMoniker": "C:\\Users\\Admin\\Documents\\GitHub\\.net-crud\\backend\\webApi\\.env",
+              "RelativeDocumentMoniker": "webApi\\.env",
+              "ToolTip": "C:\\Users\\Admin\\Documents\\GitHub\\.net-crud\\backend\\webApi\\.env",
+              "RelativeToolTip": "webApi\\.env",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2025-10-09T02:15:55.646Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\Admin\\Documents\\GitHub\\.net-crud\\backend\\webApi\\appsettings.json",
+              "RelativeDocumentMoniker": "webApi\\appsettings.json",
+              "ToolTip": "C:\\Users\\Admin\\Documents\\GitHub\\.net-crud\\backend\\webApi\\appsettings.json",
+              "RelativeToolTip": "webApi\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-10-09T02:03:38.143Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
